@@ -192,6 +192,7 @@ itsdangerous==2.2.0
     #   flask-wtf
 jinja2==3.1.6
     # via
+    #   -r requirements/base.in
     #   flask
     #   flask-babel
 jsonpath-ng==1.8.0
